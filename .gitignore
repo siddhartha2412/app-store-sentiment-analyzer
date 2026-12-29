@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data & large raw downloads
+data/*.csv
+data/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
